@@ -1,4 +1,4 @@
-::: {align="center"}
+
 # 👋 Hello, World!
 
 ### Embedded Systems • IoT • Robotics • Computer Vision • AI
